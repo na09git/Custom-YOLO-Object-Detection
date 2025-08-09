@@ -1,0 +1,49 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "Hershey's"
+    },
+    {
+      "id": 1,
+      "name": "Jolly Rancher"
+    },
+    {
+      "id": 2,
+      "name": "KitKat"
+    },
+    {
+      "id": 3,
+      "name": "M&M's"
+    },
+    {
+      "id": 4,
+      "name": "Milky Way"
+    },
+    {
+      "id": 5,
+      "name": "Reese's Peanut Butter Cups"
+    },
+    {
+      "id": 6,
+      "name": "Skittles"
+    },
+    {
+      "id": 7,
+      "name": "Snickers"
+    },
+    {
+      "id": 8,
+      "name": "Starburst"
+    },
+    {
+      "id": 9,
+      "name": "Twix"
+    }
+  ],
+  "info": {
+    "year": 2025,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}
